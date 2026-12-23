@@ -1,167 +1,432 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>STOCK LEARNER [ GOUTAM JHA ] - Stock Market Education</title>
-<meta name="description" content="Stock market basics, chart reading aur risk management seekhne ke liye Telegram channel. Sirf educational purpose ke liye.">
-<link rel="icon" href="https://iili.io/ouTs0GI.jpg">
-<style>
-  :root{
-    --bg:#0b1220;
-    --card:#121c2f;
-    --line:#22304a;
-    --text:#e8eef9;
-    --muted:#9fb0cc;
-    --accent:#2ecc8f;
-    --accent2:#1fa8d6;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Devanagari",Arial,sans-serif;
-    background:radial-gradient(1200px 600px at 50% -10%,#16264a 0%,var(--bg) 60%);
-    color:var(--text);
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  .wrap{max-width:560px;margin:0 auto;padding:20px 16px 40px}
-  .hero{text-align:center;padding:24px 0 8px}
-  .logo{
-    width:112px;height:112px;border-radius:50%;object-fit:cover;
-    border:3px solid var(--accent);
-    box-shadow:0 0 0 6px rgba(46,204,143,.12),0 10px 30px rgba(0,0,0,.45);
-  }
-  .badge{
-    display:inline-block;margin-top:16px;padding:5px 14px;border-radius:999px;
-    background:rgba(46,204,143,.12);border:1px solid rgba(46,204,143,.4);
-    color:var(--accent);font-size:12px;font-weight:600;letter-spacing:.5px;
-  }
-  h1{font-size:26px;line-height:1.25;margin:14px 0 6px;font-weight:800}
-  h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .sub{color:var(--muted);font-size:15px;max-width:440px;margin:0 auto}
-  .btn{
-    display:flex;align-items:center;justify-content:center;gap:10px;
-    margin:22px auto 4px;padding:16px 20px;width:100%;max-width:420px;
-    border-radius:14px;text-decoration:none;font-weight:700;font-size:17px;color:#fff;
-    background:linear-gradient(90deg,#229ed9,#1b7fc0);
-    box-shadow:0 10px 24px rgba(34,158,217,.35);
-    transition:transform .15s ease,box-shadow .15s ease;
-  }
-  .btn:active{transform:scale(.98)}
-  .btn svg{width:24px;height:24px;fill:#fff;flex:none}
-  .note{text-align:center;color:var(--muted);font-size:12.5px;margin-top:8px}
-  h2{font-size:19px;margin:34px 0 14px;text-align:center}
-  .grid{display:grid;gap:12px}
-  .card{
-    background:var(--card);border:1px solid var(--line);border-radius:14px;
-    padding:16px 16px 16px 16px;display:flex;gap:14px;align-items:flex-start;
-  }
-  .ico{
-    flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
-    background:rgba(31,168,214,.12);font-size:21px;
-  }
-  .card h3{font-size:16px;margin-bottom:2px}
-  .card p{font-size:14px;color:var(--muted)}
-  .steps{counter-reset:s;display:grid;gap:10px}
-  .step{
-    background:var(--card);border:1px solid var(--line);border-radius:12px;
-    padding:14px 14px 14px 56px;position:relative;font-size:14.5px;
-  }
-  .step::before{
-    counter-increment:s;content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);
-    width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
-    background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06121f;font-weight:800;font-size:14px;
-  }
-  .disclaimer{
-    margin-top:34px;padding:16px;border-radius:12px;
-    background:#0e1627;border:1px solid var(--line);
-    color:var(--muted);font-size:12.5px;line-height:1.65;
-  }
-  .disclaimer strong{color:var(--text)}
-  footer{text-align:center;margin-top:26px;color:var(--muted);font-size:12.5px}
-  footer a{color:var(--accent2);text-decoration:none;font-weight:600}
-  @media (min-width:600px){
-    h1{font-size:32px}
-    .wrap{padding-top:40px}
-  }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRADER WITH SUDHARSHAN | Stock Market Education & Analysis</title>
+    <meta name="description" content="Learn Stock Market Analysis & Chart Reading with TRADER WITH SUDHARSHAN. Join our free Telegram community for daily educational market updates.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1546598887289098');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1546598887289098&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#060B14',
+                            900: '#0B1120',
+                            800: '#111827',
+                            700: '#1E293B',
+                        },
+                        emerald: {
+                            400: '#34D399',
+                            500: '#10B981',
+                            600: '#059669',
+                        },
+                        gold: {
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                        }
+                    },
+                    animation: {
+                        'pulse-glow': 'pulseGlow 2.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'fade-in-up': 'fadeInUp 0.7s ease-out forwards',
+                    },
+                    keyframes: {
+                        pulseGlow: {
+                            '0%, 100%': { boxShadow: '0 0 18px 0 rgba(16, 185, 129, 0.45)' },
+                            '50%': { boxShadow: '0 0 32px 6px rgba(16, 185, 129, 0.7)' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(16px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Subtle animated background grid for financial aesthetic */
+        .bg-grid-pattern {
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+        
+        /* Hide scrollbar cleanly for modal content if needed */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1156654423669363');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1156654423669363&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
 </head>
-<body>
-<div class="wrap">
+<body class="bg-navy-950 text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-emerald-500/30 selection:text-emerald-200">
 
-  <section class="hero">
-    <img class="logo" src="https://iili.io/ouTs0GI.jpg" alt="Stock Learner Goutam Jha logo" width="112" height="112">
-    <div><span class="badge">📚 STOCK MARKET EDUCATION</span></div>
-    <h1><span>STOCK LEARNER</span><br>[ GOUTAM JHA ]</h1>
-    <p class="sub">Share market ki basics, chart reading aur risk management step-by-step seekhein. Sirf educational purpose ke liye.</p>
-
-    <a class="btn" href="https://t.me/+waH8Jtxbbd8wZWI1" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 15.34l-.4 4.2c.57 0 .82-.25 1.12-.54l2.69-2.57 5.57 4.08c1.02.57 1.74.27 2.02-.94l3.66-17.15h0c.32-1.5-.54-2.08-1.54-1.71L1.4 10.2C-.07 10.78-.05 11.6 1.15 11.97l5.5 1.72L19.43 5.7c.6-.4 1.15-.18.7.22"/></svg>
-      Telegram Channel Join Karein
-    </a>
-    <p class="note">Free join • Telegram app mein khulega</p>
-  </section>
-
-  <h2>Channel mein aap kya seekhenge?</h2>
-  <div class="grid">
-    <div class="card">
-      <div class="ico">📘</div>
-      <div><h3>Share Market Basics</h3><p>Stock market kaise kaam karta hai, important terms aur concepts simple language mein.</p></div>
+    <!-- Background Decorative Gradients -->
+    <div class="fixed inset-0 -z-10 pointer-events-none bg-grid-pattern">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-[420px] bg-emerald-500/10 blur-[120px] rounded-full"></div>
+        <div class="absolute bottom-0 right-0 w-[300px] h-[300px] bg-gold-500/5 blur-[100px] rounded-full"></div>
     </div>
-    <div class="card">
-      <div class="ico">📈</div>
-      <div><h3>Chart &amp; Technical Learning</h3><p>Candlestick, support-resistance aur trend samajhne ke educational examples.</p></div>
+
+    <!-- Main Container -->
+    <main class="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- 1. Header / Hero Section -->
+        <header class="pt-10 pb-12 sm:pt-16 sm:pb-16 text-center flex flex-col items-center animate-fade-in-up">
+            
+            <!-- Subtle Educational Pill Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-emerald-500/30 text-emerald-400 text-xs font-semibold tracking-wide uppercase mb-6 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                Educational Stock Market Community
+            </div>
+
+            <!-- Logo with Circular Frame, Glow & Fallback -->
+            <div class="relative mb-5 group">
+                <div class="absolute -inset-1 bg-gradient-to-tr from-emerald-500 via-teal-400 to-gold-400 rounded-full blur opacity-50 group-hover:opacity-75 transition duration-500"></div>
+                <div class="relative w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-navy-900 border border-emerald-400/50 shadow-2xl overflow-hidden flex items-center justify-center">
+                    <img 
+                        id="brand-logo"
+                        src="https://iili.io/9EzLDtqd.jpg" 
+                        alt="TRADER WITH SUDHARSHAN Logo" 
+                        class="w-full h-full object-cover rounded-full"
+                        onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');"
+                    >
+                    <!-- Fallback Initials -->
+                    <div id="logo-fallback" class="hidden w-full h-full rounded-full bg-gradient-to-br from-navy-800 to-navy-900 flex items-center justify-center text-3xl sm:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-gold-400 tracking-wider">
+                        TS
+                    </div>
+                </div>
+            </div>
+
+            <!-- Channel Name -->
+            <p class="text-sm sm:text-base font-bold tracking-[0.18em] text-gold-400 uppercase mb-3">
+                TRADER WITH SUDHARSHAN
+            </p>
+
+            <!-- Main Headline (Meta Ads Compliant - Purely Educational) -->
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-[1.15] max-w-2xl mb-4">
+                Learn Stock Market Analysis &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300">Chart Reading</span>
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-base sm:text-lg text-slate-300 max-w-xl leading-relaxed mb-8">
+                Join our Telegram community for daily market updates, Nifty &amp; BankNifty chart analysis, and price action insights.
+            </p>
+
+            <!-- Primary CTA Button (Thumb-friendly, Pulsing Glow) -->
+            <a 
+                href="https://t.me/+LkkQoMtqfIRjOGRl" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 text-navy-950 font-extrabold text-base sm:text-lg tracking-wide transition-all duration-200 transform hover:-translate-y-0.5 active:scale-[0.98] animate-pulse-glow"
+            >
+                <!-- Telegram Inline SVG Icon -->
+                <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>Join Free Telegram Channel</span>
+            </a>
+
+            <!-- Trust Badge Row -->
+            <div class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-xs sm:text-sm font-medium text-slate-300">
+                <div class="flex items-center gap-1.5">
+                    <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <span>100% Free to Join</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                    <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <span>Educational Content Only</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                    <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                    </svg>
+                    <span>Daily Market Updates</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- 2. What You Will Learn Section -->
+        <section class="py-10 sm:py-12 border-t border-slate-800/80">
+            <div class="text-center mb-8 sm:mb-10">
+                <h2 class="text-2xl sm:text-3xl font-bold text-white mb-2">
+                    What You Will Learn
+                </h2>
+                <p class="text-sm sm:text-base text-slate-400 max-w-lg mx-auto">
+                    Build strong market fundamentals with structured, easy-to-follow educational posts shared every day.
+                </p>
+            </div>
+
+            <!-- 4 Mobile-Friendly Feature Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                
+                <!-- Card 1 -->
+                <div class="bg-navy-800/70 backdrop-blur-sm border border-slate-700/60 hover:border-emerald-500/40 rounded-2xl p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
+                    <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-1.5">
+                        Daily Pre-Market &amp; Post-Market Updates
+                    </h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Stay informed with key global cues, domestic market summaries, and important sectors to observe each trading session.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-navy-800/70 backdrop-blur-sm border border-slate-700/60 hover:border-emerald-500/40 rounded-2xl p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
+                    <div class="w-11 h-11 rounded-xl bg-gold-500/10 border border-gold-500/20 flex items-center justify-center text-gold-400 mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-1.5">
+                        Technical Analysis &amp; Price Action Charts
+                    </h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Learn how to identify support, resistance, trendlines, and classic chart patterns directly from real market examples.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-navy-800/70 backdrop-blur-sm border border-slate-700/60 hover:border-emerald-500/40 rounded-2xl p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
+                    <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-1.5">
+                        Risk Management &amp; Trading Psychology
+                    </h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Understand the discipline behind position sizing, emotional control, and protecting capital in volatile markets.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-navy-800/70 backdrop-blur-sm border border-slate-700/60 hover:border-emerald-500/40 rounded-2xl p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
+                    <div class="w-11 h-11 rounded-xl bg-gold-500/10 border border-gold-500/20 flex items-center justify-center text-gold-400 mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-1.5">
+                        Educational Nifty &amp; BankNifty Insights
+                    </h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Explore objective index chart breakdowns and structural levels designed strictly to sharpen your market study.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. Secondary CTA Banner -->
+        <section class="my-10 sm:my-12">
+            <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-navy-800 via-navy-900 to-navy-800 border border-emerald-500/30 p-7 sm:p-10 text-center shadow-2xl">
+                <div class="absolute -top-12 -right-12 w-40 h-40 bg-emerald-500/15 blur-3xl rounded-full pointer-events-none"></div>
+                <div class="absolute -bottom-12 -left-12 w-40 h-40 bg-gold-500/10 blur-3xl rounded-full pointer-events-none"></div>
+                
+                <h2 class="relative text-2xl sm:text-3xl font-extrabold text-white mb-3">
+                    Ready to Sharpen Your Market Knowledge?
+                </h2>
+                <p class="relative text-sm sm:text-base text-slate-300 max-w-md mx-auto mb-6">
+                    Join learners across India receiving daily chart breakdowns and educational insights directly on Telegram.
+                </p>
+                <a 
+                    href="https://t.me/+LkkQoMtqfIRjOGRl" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    class="relative w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-base transition-all duration-200 shadow-lg hover:shadow-emerald-500/30 active:scale-[0.98]"
+                >
+                    <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                    </svg>
+                    <span>Join Telegram Now</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- 5. Meta Ads Compliance & Legal Footer -->
+        <footer class="pt-8 pb-12 border-t border-slate-800/90 text-center space-y-5">
+            
+            <!-- Educational Disclaimer -->
+            <div class="bg-navy-900/80 border border-slate-800 rounded-2xl p-4 sm:p-5 text-left sm:text-center">
+                <p class="text-xs text-slate-400 leading-relaxed">
+                    <strong class="text-slate-300">Disclaimer:</strong> All content shared on this channel is strictly for educational and informational purposes only. We are not SEBI registered advisors. Investments and trading in the securities market are subject to market risks. Please consult a certified financial advisor before making any investment decisions.
+                </p>
+            </div>
+
+            <!-- Meta / Facebook Disclaimer -->
+            <p class="text-[11px] sm:text-xs text-slate-500 leading-relaxed max-w-2xl mx-auto">
+                This site is not a part of the Facebook™ website or Facebook™ Inc. Additionally, this site is NOT endorsed by Facebook™ in any way. FACEBOOK™ is a trademark of FACEBOOK™, Inc.
+            </p>
+
+            <!-- Clickable Legal Links (Inline Modals) -->
+            <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-medium text-slate-400">
+                <button type="button" onclick="openModal('privacy')" class="hover:text-emerald-400 transition-colors underline underline-offset-4 cursor-pointer">
+                    Privacy Policy
+                </button>
+                <span class="text-slate-700">&bull;</span>
+                <button type="button" onclick="openModal('terms')" class="hover:text-emerald-400 transition-colors underline underline-offset-4 cursor-pointer">
+                    Terms &amp; Conditions
+                </button>
+                <span class="text-slate-700">&bull;</span>
+                <button type="button" onclick="openModal('disclaimer')" class="hover:text-emerald-400 transition-colors underline underline-offset-4 cursor-pointer">
+                    Disclaimer
+                </button>
+            </div>
+
+            <p class="text-xs text-slate-600">
+                &copy; 2026 TRADER WITH SUDHARSHAN. All rights reserved.
+            </p>
+
+            <!-- Promoted By Credit Line -->
+            <div class="pt-3 border-t border-slate-800/60">
+                <p class="text-xs text-slate-400">
+                    Promoted By 
+                    <a 
+                        href="https://t.me/+3XoqJNLxYHswNTc1" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        class="font-semibold text-gold-400 hover:text-emerald-400 underline underline-offset-4 transition-colors"
+                    >
+                        AD BUILD AGENCY
+                    </a>
+                </p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Reusable Inline Legal Modal -->
+    <div id="legal-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="bg-navy-900 border border-slate-700 rounded-2xl w-full max-w-lg max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+            <!-- Modal Header -->
+            <div class="flex items-center justify-between px-5 py-4 border-b border-slate-800">
+                <h3 id="modal-title" class="text-lg font-bold text-white">Policy</h3>
+                <button type="button" onclick="closeModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition cursor-pointer" aria-label="Close modal">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <!-- Modal Body -->
+            <div id="modal-body" class="p-5 overflow-y-auto text-sm text-slate-300 leading-relaxed space-y-3">
+                <!-- Content injected dynamically via JS -->
+            </div>
+            <!-- Modal Footer -->
+            <div class="px-5 py-3 border-t border-slate-800 flex justify-end">
+                <button type="button" onclick="closeModal()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-sm font-medium transition cursor-pointer">
+                    Close
+                </button>
+            </div>
+        </div>
     </div>
-    <div class="card">
-      <div class="ico">🛡️</div>
-      <div><h3>Risk Management</h3><p>Capital ko kaise manage karein aur trading discipline kaise banayein.</p></div>
-    </div>
-    <div class="card">
-      <div class="ico">🧠</div>
-      <div><h3>Trading Psychology</h3><p>Emotions control karna aur sahi mindset ke saath market ko samajhna.</p></div>
-    </div>
-  </div>
 
-  <h2>Join kaise karein?</h2>
-  <div class="steps">
-    <div class="step">Upar diye gaye <strong>Telegram Channel Join Karein</strong> button par click karein.</div>
-    <div class="step">Telegram app khulne par <strong>Join</strong> par tap karein.</div>
-    <div class="step">Channel mein diye gaye educational content se seekhna shuru karein.</div>
-  </div>
+    <!-- Interactive JavaScript -->
+    <script>
+        // Legal Modal Content Data
+        const legalContent = {
+            privacy: {
+                title: "Privacy Policy",
+                body: `
+                    <p>At <strong>TRADER WITH SUDHARSHAN</strong>, we respect your privacy. This website is a simple informational landing page that directs users to our public Telegram educational channel.</p>
+                    <p>We do not directly collect personal information such as your name, email address, phone number, or payment details on this webpage.</p>
+                    <p>Third-party platforms (such as Meta/Facebook or Telegram) may use cookies or standard analytics in accordance with their own respective privacy policies when you interact with ads or click external links.</p>
+                `
+            },
+            terms: {
+                title: "Terms & Conditions",
+                body: `
+                    <p>By accessing this website and joining the <strong>TRADER WITH SUDHARSHAN</strong> Telegram channel, you agree that all material shared is solely for educational and informational purposes.</p>
+                    <p>You acknowledge that stock market participation involves financial risk and that you are solely responsible for your own trading and investment decisions.</p>
+                    <p>We reserve the right to update or modify educational content and these terms at any time without prior notice.</p>
+                `
+            },
+            disclaimer: {
+                title: "Disclaimer",
+                body: `
+                    <p>All content shared on this channel is strictly for educational and informational purposes only. We are <strong>not SEBI registered advisors</strong>.</p>
+                    <p>Investments and trading in the securities market are subject to market risks. Past performance or historical chart studies do not guarantee future results.</p>
+                    <p>Please consult a certified financial advisor before making any investment decisions.</p>
+                `
+            }
+        };
 
-  <a class="btn" href="https://t.me/+waH8Jtxbbd8wZWI1" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 15.34l-.4 4.2c.57 0 .82-.25 1.12-.54l2.69-2.57 5.57 4.08c1.02.57 1.74.27 2.02-.94l3.66-17.15h0c.32-1.5-.54-2.08-1.54-1.71L1.4 10.2C-.07 10.78-.05 11.6 1.15 11.97l5.5 1.72L19.43 5.7c.6-.4 1.15-.18.7.22"/></svg>
-    Telegram Par Join Karein
-  </a>
+        const modal = document.getElementById('legal-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalBody = document.getElementById('modal-body');
 
-  <div class="disclaimer">
-    <strong>Disclaimer:</strong> Is page par aur channel mein di gayi sabhi jaankari sirf <strong>educational aur informational</strong> purpose ke liye hai. Yeh kisi bhi prakar ki investment advice, trading tip ya financial advice nahi hai. Hum kisi bhi return ya profit ki guarantee nahi dete. Share market mein investment aur trading market risks ke adheen hoti hai, jisme nuksaan ho sakta hai. Koi bhi nirnay lene se pehle apne registered financial advisor se salah zaroor lein. Past performance future results ki guarantee nahi hai. Yeh channel SEBI registered nahi hai.
-  </div>
+        function openModal(type) {
+            const content = legalContent[type];
+            if (!content) return;
+            modalTitle.textContent = content.title;
+            modalBody.innerHTML = content.body;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
 
-  <footer>
-    <p>© 2026 STOCK LEARNER [ GOUTAM JHA ]. All rights reserved.</p>
-    <p style="margin-top:6px">Promoted By <a href="https://t.me/+3XoqJNLxYHswNTc1" target="_blank" rel="noopener">AD BUILD AGENCY</a></p>
-  </footer>
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
 
-</div>
+        // Close modal when clicking outside the dialog box
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                closeModal();
+            }
+        });
+    </script>
 </body>
 </html>
